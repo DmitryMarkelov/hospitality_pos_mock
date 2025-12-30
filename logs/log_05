@@ -1,0 +1,176 @@
+---------------------------- PROCESS ENDED (19387) for package com.hotel.ordering ----------------------------
+2025-12-29 20:53:04.775  8574-8604  eibi                    com....android.googlequicksearchbox  E  (REDACTED) Trace %s timed out after %d ms. Complete trace: %s (Explain with AI)
+                                                                                                    eicq: 
+                                                                                                    	at tk_trace.ZwiebackCookieProviderImpl#extractZwieback(Started After:0)
+                                                                                                    	at tk_trace.ZwiebackCookieProviderImpl#getCookie(Started After:0)
+                                                                                                    	at tk_trace.Synclet: RobinEligibilityLoggingSynclet 1(Started After:0)
+                                                                                                    	at tk_trace.NoAccountWorkerFactory startWork()(Started After:0)
+                                                                                                    	at tk_trace.com.google.apps.tiktok.sync.impl.workmanager.SyncPeriodicWorker startWork()(Started After:0)
+                                                                                                    	at tk_trace.com.google.apps.tiktok.sync.impl.workmanager.SyncPeriodicWorker startWork()(Started After:0)
+                                                                                                    	at tk_trace.WorkManager:TikTokListenableWorker startWork(Started After:0)
+2025-12-29 20:53:04.901 19709-19709 chbox:googleapp         pid-19709                            E  Not starting debugger since process cannot load the jdwp agent.
+2025-12-29 20:53:05.372   568-1829  IPCThreadState          system_server                        E  Binder transaction failure. id: 7783669, BR_*: 29189, error: -22 (Invalid argument)
+2025-12-29 20:53:05.412   401-401   BpTransact...edListener surfaceflinger                       E  Failed to transact (-32)
+2025-12-29 20:53:05.440 19709-19740 bppp                    com....android.googlequicksearchbox  E  fetch grpc failed (Explain with AI)
+                                                                                                    java.util.NoSuchElementException: No value present
+                                                                                                    	at j$.util.Optional.orElseThrow(r8-map-id-4fe7f9080c05de56895999bd6e78a36be65fb82f8bd99a720699a51b0a308840:10)
+                                                                                                    	at bppp.a(PG:183)
+                                                                                                    	at bppn.invokeSuspend(PG:12)
+                                                                                                    	at fhis.resumeWith(PG:12)
+                                                                                                    	at fhsq.run(PG:115)
+                                                                                                    	at egre.run(PG:3)
+                                                                                                    	at cmtx.run(PG:5)
+                                                                                                    	at epyo.run(PG:46)
+                                                                                                    	at cmtj.run(PG:81)
+                                                                                                    	at java.lang.Thread.run(Thread.java:1012)
+                                                                                                    	at cmvb.run(PG:63)
+2025-12-29 20:53:08.394   568-1401  TaskPersister           system_server                        E  File error accessing recents directory (directory doesn't exist?).
+2025-12-29 20:53:19.601 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.615 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785365, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.618 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785369, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.620 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785373, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.622 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785377, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.625 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785381, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.627 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785385, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.631 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785389, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.641 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785399, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.644 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785409, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.645 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785413, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.645 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785417, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.646 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785421, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.646 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785425, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.674 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785450, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.675 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785454, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.677 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785458, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.696 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785475, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.697 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785479, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.698 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785483, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.699 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785487, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.700 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785491, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.700 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785495, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.713 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785542, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.714 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785546, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.714 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.722 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7785585, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:19.732 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.735 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.741 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.755 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.758 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.759 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.766 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.767 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.778 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.786 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.806 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.809 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.836 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.853 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.886 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.900 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.917 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:19.920 19760-19760 Parcel                  pid-19760                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.005 19760-19760 IPCThreadState          pid-19760                            E  Binder transaction failure. id: 7786625, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.213 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.232 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786770, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.232 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786774, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.234 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786778, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.234 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786782, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.235 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786786, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.237 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786790, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.239 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786794, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.241 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786803, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.243 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786812, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.244 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786817, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.245 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786821, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.245 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786825, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.245 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786829, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.249 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786853, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.249 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786857, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.249 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786861, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.253 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786876, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.253 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786880, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.254 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786884, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.254 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786888, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.255 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786892, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.256 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786896, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.265 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786943, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.265 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786947, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.266 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.272 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7786986, BR_*: 29201, error: -1 (Operation not permitted)
+2025-12-29 20:53:20.279 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.282 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.287 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.298 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.302 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.303 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.310 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.311 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.318 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.325 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.339 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.343 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.358 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.370 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.402 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.413 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.428 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.432 19771-19771 Parcel                  pid-19771                            E  Reading a NULL string not supported here.
+2025-12-29 20:53:20.459 19771-19771 IPCThreadState          pid-19771                            E  Binder transaction failure. id: 7788013, BR_*: 29201, error: -1 (Operation not permitted)
+---------------------------- PROCESS STARTED (19778) for package com.hotel.ordering ----------------------------
+2025-12-29 20:53:24.001   568-1401  TaskPersister           system_server                        E  File error accessing recents directory (directory doesn't exist?).
+2025-12-29 20:53:26.075 19778-19778 AndroidRuntime          com.hotel.ordering                   E  FATAL EXCEPTION: main (Explain with AI)
+                                                                                                    Process: com.hotel.ordering, PID: 19778
+                                                                                                    java.lang.IllegalArgumentException: red = 1.0295063, green = 1.0295063, blue = 1.0295063, alpha = 1.0 outside the range for sRGB IEC61966-2.1 (id=0, model=Rgb)
+                                                                                                    	at androidx.compose.ui.graphics.ColorKt.Color(Color.kt:410)
+                                                                                                    	at androidx.compose.ui.graphics.ColorKt.Color$default(Color.kt:403)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$CategoryCard$1.invoke(HomeScreen.kt:300)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$CategoryCard$1.invoke(HomeScreen.kt:289)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:118)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.material3.CardKt$Card$4.invoke(Card.kt:886)
+                                                                                                    	at androidx.compose.material3.CardKt$Card$4.invoke(Card.kt:154)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.material3.SurfaceKt$Surface$3.invoke(Surface.kt:243)
+                                                                                                    	at androidx.compose.material3.SurfaceKt$Surface$3.invoke(Surface.kt:221)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:228)
+                                                                                                    	at androidx.compose.material3.SurfaceKt.Surface-o_FOJdg(Surface.kt:218)
+                                                                                                    	at androidx.compose.material3.CardKt.Card(Card.kt:143)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt.CategoryCard(HomeScreen.kt:274)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$CategoryCard$2.invoke(Unknown Source:12)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$CategoryCard$2.invoke(Unknown Source:10)
+                                                                                                    	at androidx.compose.runtime.RecomposeScopeImpl.compose(RecomposeScopeImpl.kt:192)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.recomposeToGroupEnd(Composer.kt:2556)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.skipCurrentGroup(Composer.kt:2827)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.doCompose(Composer.kt:3314)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.recompose$runtime_release(Composer.kt:3265)
+                                                                                                    	at androidx.compose.runtime.CompositionImpl.recompose(Composition.kt:940)
+                                                                                                    	at androidx.compose.runtime.Recomposer.performRecompose(Recomposer.kt:1155)
+                                                                                                    	at androidx.compose.runtime.Recomposer.access$performRecompose(Recomposer.kt:127)
+                                                                                                    	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:583)
+                                                                                                    	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:551)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiFrameClock$withFrameNanos$2$callback$1.doFrame(AndroidUiFrameClock.android.kt:41)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiDispatcher.performFrameDispatch(AndroidUiDispatcher.android.kt:109)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiDispatcher.access$performFrameDispatch(AndroidUiDispatcher.android.kt:41)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiDispatcher$dispatchCallback$1.doFrame(AndroidUiDispatcher.android.kt:69)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1404)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1415)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1015)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:941)
+                                                                                                    	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1389)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:959)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:100)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:232)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+2025-12-29 20:53:26.075 19778-19778 AndroidRuntime          com.hotel.ordering                   E  	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+                                                                                                    	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.runtime.PausableMonotonicFrameClock@a73f625, androidx.compose.ui.platform.MotionDurationScaleImpl@dfd43fa, StandaloneCoroutine{Cancelling}@ce84dab, AndroidUiDispatcher@3d55c08]
+---------------------------- PROCESS ENDED (19778) for package com.hotel.ordering ----------------------------
+2025-12-29 20:53:26.721   568-1831  IPCThreadState          system_server                        E  Binder transaction failure. id: 7791745, BR_*: 29189, error: -22 (Invalid argument)
+2025-12-29 20:53:26.761   401-401   BpTransact...edListener surfaceflinger                       E  Failed to transact (-32)
+2025-12-29 20:53:29.730   568-1401  TaskPersister           system_server                        E  File error accessing recents directory (directory doesn't exist?).

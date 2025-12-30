@@ -1,0 +1,145 @@
+--------- beginning of main
+--------- beginning of system
+2025-12-31 00:35:34.771  4374-4374  .hotel.ordering         com.hotel.ordering                   I  Late-enabling -Xcheck:jni
+2025-12-31 00:35:34.858  4374-4374  .hotel.ordering         com.hotel.ordering                   I  Using CollectorTypeCMC GC.
+2025-12-31 00:35:34.878  4374-4374  nativeloader            com.hotel.ordering                   D  Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+2025-12-31 00:35:34.932  4374-4374  re-initialized>         com.hotel.ordering                   W  type=1400 audit(0.0:454): avc:  granted  { execute } for  path="/data/data/com.hotel.ordering/code_cache/startup_agents/69b40b6c-agent.so" dev="dm-44" ino=16476 scontext=u:r:untrusted_app:s0:c218,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c218,c256,c512,c768 tclass=file app=com.hotel.ordering
+2025-12-31 00:35:34.939  4374-4374  nativeloader            com.hotel.ordering                   D  Load /data/user/0/com.hotel.ordering/code_cache/startup_agents/69b40b6c-agent.so using system ns (caller=<unknown>): ok
+2025-12-31 00:35:34.956  4374-4374  .hotel.ordering         com.hotel.ordering                   W  DexFile /data/data/com.hotel.ordering/code_cache/.studio/instruments-cbb5ff5f.jar is in boot class path but is not in a known location
+2025-12-31 00:35:35.048  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Redefining intrinsic method java.lang.Thread java.lang.Thread.currentThread(). This may cause the unexpected use of the original definition of java.lang.Thread java.lang.Thread.currentThread()in methods that have already been compiled.
+2025-12-31 00:35:35.048  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Redefining intrinsic method boolean java.lang.Thread.interrupted(). This may cause the unexpected use of the original definition of boolean java.lang.Thread.interrupted()in methods that have already been compiled.
+2025-12-31 00:35:35.081  4374-4374  CompatChangeReporter    com.hotel.ordering                   D  Compat change id reported: 242716250; UID 10218; state: ENABLED
+2025-12-31 00:35:35.129  4374-4374  ziparchive              com.hotel.ordering                   W  Unable to open '/data/app/~~9fi55h-kDODjl0rwcgatJA==/com.hotel.ordering-J_ZmRq0VdZXDaJwqsmamSg==/base.dm': No such file or directory
+2025-12-31 00:35:35.129  4374-4374  ziparchive              com.hotel.ordering                   W  Unable to open '/data/app/~~9fi55h-kDODjl0rwcgatJA==/com.hotel.ordering-J_ZmRq0VdZXDaJwqsmamSg==/base.dm': No such file or directory
+2025-12-31 00:35:35.639  4374-4374  nativeloader            com.hotel.ordering                   D  Configuring clns-7 for other apk /data/app/~~9fi55h-kDODjl0rwcgatJA==/com.hotel.ordering-J_ZmRq0VdZXDaJwqsmamSg==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~9fi55h-kDODjl0rwcgatJA==/com.hotel.ordering-J_ZmRq0VdZXDaJwqsmamSg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.hotel.ordering
+2025-12-31 00:35:35.653  4374-4374  GraphicsEnvironment     com.hotel.ordering                   V  Currently set values for:
+2025-12-31 00:35:35.654  4374-4374  GraphicsEnvironment     com.hotel.ordering                   V    angle_gl_driver_selection_pkgs=[]
+2025-12-31 00:35:35.654  4374-4374  GraphicsEnvironment     com.hotel.ordering                   V    angle_gl_driver_selection_values=[]
+2025-12-31 00:35:35.654  4374-4374  GraphicsEnvironment     com.hotel.ordering                   V  Global.Settings values are invalid: number of packages: 0, number of values: 0
+2025-12-31 00:35:35.654  4374-4374  GraphicsEnvironment     com.hotel.ordering                   V  Neither updatable production driver nor prerelease driver is supported.
+2025-12-31 00:35:35.800  4374-4374  HWUI                    com.hotel.ordering                   W  Unknown dataspace 0
+2025-12-31 00:35:36.051  4374-4379  .hotel.ordering         com.hotel.ordering                   I  Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals()
+2025-12-31 00:35:36.142  4374-4374  System.err              com.hotel.ordering                   W  SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2025-12-31 00:35:36.143  4374-4374  System.err              com.hotel.ordering                   W  SLF4J: Defaulting to no-operation (NOP) logger implementation
+2025-12-31 00:35:36.144  4374-4374  System.err              com.hotel.ordering                   W  SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2025-12-31 00:35:36.180  4374-4395  OrderRepo               com.hotel.ordering                   D  Connecting to ws://172.236.234.162:9081/ws/room/1504
+2025-12-31 00:35:36.215  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+                                                                                                    Common causes for lock verification issues are non-optimized dex code
+                                                                                                    and incorrect proguard optimizations.
+2025-12-31 00:35:36.215  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+2025-12-31 00:35:36.216  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+2025-12-31 00:35:36.216  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+2025-12-31 00:35:36.216  4374-4374  .hotel.ordering         com.hotel.ordering                   W  Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+2025-12-31 00:35:36.272  4374-4395  TrafficStats            com.hotel.ordering                   D  tagSocket(109) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:35:36.520  4374-4390  EGL_emulation           com.hotel.ordering                   I  Opening libGLESv1_CM_emulation.so
+2025-12-31 00:35:36.520  4374-4390  EGL_emulation           com.hotel.ordering                   I  Opening libGLESv2_emulation.so
+2025-12-31 00:35:36.529  4374-4390  HWUI                    com.hotel.ordering                   W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2025-12-31 00:35:36.530  4374-4390  HWUI                    com.hotel.ordering                   W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2025-12-31 00:35:36.547  4374-4390  Gralloc4                com.hotel.ordering                   I  mapper 4.x is not supported
+2025-12-31 00:35:36.677  4374-4387  HWUI                    com.hotel.ordering                   I  Davey! duration=975ms; Flags=1, FrameTimelineVsyncId=28930776, IntendedVsync=75029264397799, Vsync=75029381064461, InputEventId=0, HandleInputStart=75029385074234, AnimationStart=75029385077359, PerformTraversalsStart=75029385192526, DrawStart=75030153385693, FrameDeadline=75029281064465, FrameInterval=75029384957359, FrameStartTime=16666666, SyncQueued=75030179008235, SyncStart=75030180406026, IssueDrawCommandsStart=75030181452401, SwapBuffers=75030216553901, FrameCompleted=75030241607401, DequeueBufferDuration=2583, QueueBufferDuration=17101541, GpuCompleted=75030241557985, SwapBuffersCompleted=75030241607401, DisplayPresentTime=16960825855817, CommandSubmissionCompleted=75030216553901, 
+2025-12-31 00:35:36.686  4374-4374  Choreographer           com.hotel.ordering                   I  Skipped 48 frames!  The application may be doing too much work on its main thread.
+2025-12-31 00:35:36.721  4374-4407  HWUI                    com.hotel.ordering                   W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2025-12-31 00:35:36.722  4374-4407  HWUI                    com.hotel.ordering                   W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2025-12-31 00:35:37.408  4374-4398  OrderRepo               com.hotel.ordering                   D  Connected!
+2025-12-31 00:35:41.090  4374-4410  ProfileInstaller        com.hotel.ordering                   D  Installing profile for com.hotel.ordering
+2025-12-31 00:35:51.539  4374-4374  WindowOnBackDispatcher  com.hotel.ordering                   W  OnBackInvokedCallback is not enabled for the application.
+                                                                                                    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+2025-12-31 00:35:51.626  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=1660.41ms min=3.52ms max=14147.24ms count=9
+2025-12-31 00:35:52.274  4374-4434  TrafficStats            com.hotel.ordering                   D  tagSocket(5) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:35:52.274  4374-4415  TrafficStats            com.hotel.ordering                   D  tagSocket(124) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:35:52.274  4374-4430  TrafficStats            com.hotel.ordering                   D  tagSocket(146) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:35:52.282  4374-4416  TrafficStats            com.hotel.ordering                   D  tagSocket(145) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:35:52.284  4374-4425  TrafficStats            com.hotel.ordering                   D  tagSocket(129) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:35:53.258  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=30.77ms min=3.10ms max=787.95ms count=47
+2025-12-31 00:35:53.306  4374-4379  .hotel.ordering         com.hotel.ordering                   I  Compiler allocated 4599KB to compile void com.hotel.ordering.presentation.screens.ItemDetailScreenKt$ItemDetailScreen$7.invoke(androidx.compose.foundation.layout.PaddingValues, androidx.compose.runtime.Composer, int)
+2025-12-31 00:35:53.661  4374-4374  CompatChangeReporter    com.hotel.ordering                   D  Compat change id reported: 289878283; UID 10218; state: ENABLED
+2025-12-31 00:35:55.450  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=53.43ms min=11.55ms max=1453.94ms count=41
+2025-12-31 00:35:56.455  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=111.69ms min=16.45ms max=837.76ms count=9
+2025-12-31 00:35:57.469  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=19.26ms min=1.12ms max=111.51ms count=49
+2025-12-31 00:35:58.584  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=371.56ms min=23.76ms max=998.90ms count=3
+2025-12-31 00:36:00.415  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=28.14ms min=2.21ms max=954.87ms count=51
+2025-12-31 00:36:00.489  4374-4393  TrafficStats            com.hotel.ordering                   D  tagSocket(145) with statsTag=0xffffffff, statsUid=-1
+2025-12-31 00:36:01.418  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=16.98ms min=11.50ms max=24.82ms count=59
+2025-12-31 00:36:02.435  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=16.66ms min=13.66ms max=19.96ms count=61
+2025-12-31 00:36:03.435  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=16.65ms min=14.12ms max=19.52ms count=60
+2025-12-31 00:36:05.418  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=141.60ms min=13.39ms max=1746.40ms count=14
+2025-12-31 00:36:07.655  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=42.21ms min=12.66ms max=1335.92ms count=53
+2025-12-31 00:36:16.608  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=4476.45ms min=16.10ms max=8936.79ms count=2
+2025-12-31 00:36:26.534  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=4954.20ms min=4.92ms max=9903.47ms count=2
+2025-12-31 00:36:33.855  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=3649.33ms min=5.23ms max=7293.43ms count=2
+2025-12-31 00:36:43.881  4374-4390  EGL_emulation           com.hotel.ordering                   D  app_time_stats: avg=5012.56ms min=7.97ms max=10017.15ms count=2
+--------- beginning of crash
+2025-12-31 00:36:43.908  4374-4374  AndroidRuntime          com.hotel.ordering                   D  Shutting down VM
+2025-12-31 00:36:43.915  4374-4374  AndroidRuntime          com.hotel.ordering                   E  FATAL EXCEPTION: main (Explain with AI)
+                                                                                                    Process: com.hotel.ordering, PID: 4374
+                                                                                                    java.lang.IllegalArgumentException: red = 1.0295063, green = 1.0295063, blue = 1.0295063, alpha = 1.0 outside the range for sRGB IEC61966-2.1 (id=0, model=Rgb)
+                                                                                                    	at androidx.compose.ui.graphics.ColorKt.Color(Color.kt:410)
+                                                                                                    	at androidx.compose.ui.graphics.ColorKt.Color$default(Color.kt:403)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$CategoryCard$1.invoke(HomeScreen.kt:317)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$CategoryCard$1.invoke(HomeScreen.kt:306)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:118)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.material3.CardKt$Card$4.invoke(Card.kt:886)
+                                                                                                    	at androidx.compose.material3.CardKt$Card$4.invoke(Card.kt:154)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.material3.SurfaceKt$Surface$3.invoke(Surface.kt:243)
+                                                                                                    	at androidx.compose.material3.SurfaceKt$Surface$3.invoke(Surface.kt:221)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:228)
+                                                                                                    	at androidx.compose.material3.SurfaceKt.Surface-o_FOJdg(Surface.kt:218)
+                                                                                                    	at androidx.compose.material3.CardKt.Card(Card.kt:143)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt.CategoryCard(HomeScreen.kt:291)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$HomeScreen$3$3$1$1$1$1.invoke(HomeScreen.kt:177)
+                                                                                                    	at com.hotel.ordering.presentation.screens.HomeScreenKt$HomeScreen$3$3$1$1$1$1.invoke(HomeScreen.kt:176)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:139)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.foundation.lazy.grid.LazyGridItemProviderImpl$Item$1.invoke(LazyGridItemProvider.kt:78)
+                                                                                                    	at androidx.compose.foundation.lazy.grid.LazyGridItemProviderImpl$Item$1.invoke(LazyGridItemProvider.kt:76)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:248)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazyLayoutPinnableItemKt.LazyLayoutPinnableItem(LazyLayoutPinnableItem.kt:58)
+                                                                                                    	at androidx.compose.foundation.lazy.grid.LazyGridItemProviderImpl.Item(LazyGridItemProvider.kt:76)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt$SkippableItem$1.invoke(LazyLayoutItemContentFactory.kt:135)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt$SkippableItem$1.invoke(LazyLayoutItemContentFactory.kt:134)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:248)
+                                                                                                    	at androidx.compose.runtime.saveable.SaveableStateHolderImpl.SaveableStateProvider(SaveableStateHolder.kt:84)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazySaveableStateHolder.SaveableStateProvider(LazySaveableStateHolder.kt:85)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt.SkippableItem-JVlU9Rs(LazyLayoutItemContentFactory.kt:134)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt.access$SkippableItem-JVlU9Rs(LazyLayoutItemContentFactory.kt:1)
+2025-12-31 00:36:43.918  4374-4374  AndroidRuntime          com.hotel.ordering                   E  	at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactory$CachedItemContent$createContentLambda$1.invoke(LazyLayoutItemContentFactory.kt:101) (Explain with AI)
+                                                                                                    	at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactory$CachedItemContent$createContentLambda$1.invoke(LazyLayoutItemContentFactory.kt:91)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:109)
+                                                                                                    	at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:35)
+                                                                                                    	at androidx.compose.runtime.RecomposeScopeImpl.compose(RecomposeScopeImpl.kt:192)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.recomposeToGroupEnd(Composer.kt:2556)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.skipCurrentGroup(Composer.kt:2827)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.doCompose(Composer.kt:3314)
+                                                                                                    	at androidx.compose.runtime.ComposerImpl.recompose$runtime_release(Composer.kt:3265)
+                                                                                                    	at androidx.compose.runtime.CompositionImpl.recompose(Composition.kt:940)
+                                                                                                    	at androidx.compose.runtime.Recomposer.performRecompose(Recomposer.kt:1155)
+                                                                                                    	at androidx.compose.runtime.Recomposer.access$performRecompose(Recomposer.kt:127)
+                                                                                                    	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:583)
+                                                                                                    	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:551)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiFrameClock$withFrameNanos$2$callback$1.doFrame(AndroidUiFrameClock.android.kt:41)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiDispatcher.performFrameDispatch(AndroidUiDispatcher.android.kt:109)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiDispatcher.access$performFrameDispatch(AndroidUiDispatcher.android.kt:41)
+                                                                                                    	at androidx.compose.ui.platform.AndroidUiDispatcher$dispatchCallback$1.doFrame(AndroidUiDispatcher.android.kt:69)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1404)
+                                                                                                    	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1415)
+                                                                                                    	at android.view.Choreographer.doCallbacks(Choreographer.java:1015)
+                                                                                                    	at android.view.Choreographer.doFrame(Choreographer.java:941)
+                                                                                                    	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1389)
+                                                                                                    	at android.os.Handler.handleCallback(Handler.java:959)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:100)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:232)
+                                                                                                    	at android.os.Looper.loop(Looper.java:317)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8705)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+2025-12-31 00:36:43.932  4374-4374  Process                 com.hotel.ordering                   I  Sending signal. PID: 4374 SIG: 9

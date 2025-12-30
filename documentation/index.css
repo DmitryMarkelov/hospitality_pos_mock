@@ -1,0 +1,170 @@
+@font-face {
+  font-family: 'Product Sans';
+  src: url('/fonts/product-sans/product-sans-regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Serif';
+  src: url('/fonts/source-serif/source-serif-it.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Product Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --drop-shadow-stacked-sm: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.5))
+    drop-shadow(0 1px 1px rgba(0, 0, 0, 0.5)) drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5));
+}
+
+@utility drop-shadow-stacked-sm {
+  filter: var(--drop-shadow-stacked-sm);
+}
+
+@layer base {
+  :root {
+    /* --- MODE 1: LIGHT (Default) --- */
+    --bg-app: #f8fafc; /* slate-50 */
+    --bg-card: #ffffff; /* white */
+    --text-primary: #1e293b; /* slate-800 */
+    --text-secondary: #94a3b8; /* slate-400 */
+    --text-overlay: #ffffff; /* Always white in Day mode */
+    --border-color: #e2e8f0; /* slate-200 */
+    --icon-inactive: #cbd5e1; /* slate-300 */
+    --image-filter: none; /* Normal photos */
+    --overlay-gradient: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+
+    /* NEW: Semantic Colors */
+    --color-accent: #3b82f6; /* blue-500 (Brand Color) */
+    --color-indicator: #4ade80; /* green-400 (Success/On State) */
+    --color-weather-sun: #f97316; /* orange-500 */
+    --color-weather-rain: #6366f1; /* indigo-500 */
+  }
+
+  [data-theme='dark'] {
+    /* --- MODE 2: DARK (Modern Slate) --- */
+    --bg-app: #0f172a; /* slate-900 */
+    --bg-card: #1e293b; /* slate-800 */
+    --text-primary: #f1f5f9; /* slate-100 */
+    --text-secondary: #94a3b8; /* slate-400 */
+    --text-overlay: #ffffff; /* Still white in Dark mode */
+    --border-color: #334155; /* slate-700 */
+    --icon-inactive: #475569; /* slate-600 */
+    --image-filter: brightness(0.8); /* Just dim it slightly */
+
+    /* Colors stay the same in Dark Mode */
+    --color-accent: #60a5fa; /* blue-400 (Lighter for contrast) */
+    --color-indicator: #4ade80; /* green-400 */
+    --color-weather-sun: #fb923c;
+    --color-weather-rain: #818cf8;
+  }
+
+  [data-theme='midnight'] {
+    --bg-app: #000000; /* Pure Black */
+    --bg-card: #000000; /* Pure Black Cards */
+
+    /* Text/Borders (Similar to OLED structure, but Neutral colors) */
+    --text-primary: #f1f5f9; /* slate-100 */
+    --text-secondary: #94a3b8; /* slate-400 */
+    --border-color: #262626; /* neutral-800 */
+    --icon-inactive: #404040; /* neutral-700 */
+
+    /* Colors (COPIED FROM DARK MODE - Blue/Green/Orange) */
+    --color-accent: #60a5fa; /* blue-400 */
+    --color-indicator: #4ade80; /* green-400 */
+    --color-weather-sun: #fb923c; /* orange-400 */
+    --color-weather-rain: #818cf8; /* indigo-400 */
+
+    /* Images: Darkened, but FULL COLOR */
+    --image-filter: brightness(0.6);
+    --overlay-gradient: linear-gradient(
+      to top,
+      black,
+      transparent
+    ); /* Add shadow back since image has color */
+    --text-overlay: #ffffff;
+  }
+
+  [data-theme='oled'] {
+    /* --- MODE 3: RED NIGHT MODE (Tactical/OLED) --- */
+    --bg-app: #000000;
+    --bg-card: #000000;
+
+    /* Text is Red */
+    --text-primary: #ef4444; /* red-500 (Readable Red) */
+    --text-secondary: #7f1d1d; /* red-900 (Dim Red) */
+    --text-overlay: #ef4444; /* IN OLED: Turn overlay text RED */
+    --border-color: #450a0a; /* Very Dark Red Border */
+    --icon-inactive: #450a0a; /* Faded Red */
+
+    /* THE MAGIC FILTER: Grayscale -> Sepia -> Red Hue -> Darken */
+    --image-filter: grayscale(100%) sepia(100%) hue-rotate(-50deg) saturate(600%) brightness(0.4);
+
+    /* In OLED, we don't need a black gradient overlay because the image is already dark */
+    --overlay-gradient: none;
+
+    /* FORCE ALL ACCENTS TO RED */
+    --color-accent: #ef4444; /* Red */
+    --color-indicator: #ef4444; /* Red (Even 'Success' is red now) */
+
+    /* Flatten Weather Colors to Red */
+    --color-weather-sun: #ef4444;
+    --color-weather-rain: #ef4444;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* --- kill the big page-shell focus ring --- */
+html:focus,
+body:focus,
+#root:focus {
+  outline: none !important;
+}
+
+/* optional utility to suppress focus on a specific element */
+.no-focus-ring:focus,
+.no-focus-ring:focus-visible {
+  @apply outline-none ring-0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Product Sans', sans-serif;
+  -webkit-touch-callout: none;
+  -webkit-text-size-adjust: none;
+  width: 100vw;
+  overflow-x: hidden;
+  background-color: transparent !important;
+}
+
+@keyframes pulse-scale {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.5);
+    opacity: 0.5;
+  }
+}
